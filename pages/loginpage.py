@@ -6,10 +6,10 @@ class login:
         self.driver = driver
 
     def enter_username(self):
-        self.driver.find_element(*login.un).send_keys(u)
+        self.driver.find_element(*login.un).send_keys()
 
     def enter_password(self):
-        self.driver.find_element(login.pwd).send_keys(p)
+        self.driver.find_element(login.pwd).send_keys()
 
 
     def click_login(self):
